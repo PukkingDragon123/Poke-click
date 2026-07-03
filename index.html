@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Poké-Click — Pokémon Clicker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23e83030'/><rect x='2' y='15' width='28' height='3' fill='%23222'/><circle cx='16' cy='16' r='5' fill='%23fff' stroke='%23222' stroke-width='2'/></svg>">
+</head>
+<body>
+<div id="scaler">
+  <div id="console">
+
+    <!-- ============ TOP SCREEN (battle) ============ -->
+    <div id="top-shell">
+      <div class="cam-dot"></div>
+      <div id="top-bezel">
+        <div id="top-screen" class="bg-fields">
+          <div id="battle-hud">
+            <button id="stage-prev" class="hud-btn" title="Previous stage">◀</button>
+            <div id="stage-label">STAGE 1</div>
+            <button id="stage-next" class="hud-btn" title="Next stage">▶</button>
+            <div id="hud-right">
+              <span id="hud-coins">🪙 0</span>
+              <span id="hud-candy">🍬 0</span>
+              <button id="settings-btn" class="hud-btn" title="Settings">⚙</button>
+            </div>
+          </div>
+          <div id="enemy-area"></div>
+          <div id="ally-area"></div>
+          <div id="fx-layer"></div>
+          <div id="top-banner"></div>
+          <div class="scanlines"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ HINGE ============ -->
+    <div id="hinge">
+      <div class="speaker"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div id="hinge-logo">POKÉ·CLICK</div>
+      <div class="speaker"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+
+    <!-- ============ BOTTOM SCREEN (touch UI) ============ -->
+    <div id="bottom-shell">
+      <div class="deco-dpad">
+        <span class="dp up"></span><span class="dp left"></span><span class="dp mid"></span><span class="dp right"></span><span class="dp down"></span>
+      </div>
+      <div id="bottom-bezel">
+        <div id="bottom-screen">
+          <nav id="tabs">
+            <button data-tab="fight" class="active">⚔<span>FIGHT</span></button>
+            <button data-tab="team">🎒<span>TEAM</span></button>
+            <button data-tab="train">🏋️<span>TRAIN</span></button>
+            <button data-tab="shop">🛒<span>SHOP</span></button>
+            <button data-tab="eggs">🥚<span>EGGS</span><b id="eggs-badge" class="badge"></b></button>
+            <button data-tab="dex">📘<span>DEX</span></button>
+          </nav>
+          <div id="panels">
+            <div id="panel-fight" class="panel active"></div>
+            <div id="panel-team" class="panel"></div>
+            <div id="panel-train" class="panel"></div>
+            <div id="panel-shop" class="panel"></div>
+            <div id="panel-eggs" class="panel"></div>
+            <div id="panel-dex" class="panel"></div>
+          </div>
+          <div id="toast-layer"></div>
+          <div id="modal-layer"></div>
+        </div>
+      </div>
+      <div class="deco-btns">
+        <span class="ab a">A</span><span class="ab b">B</span><span class="ab x">X</span><span class="ab y">Y</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="js/data/types.js"></script>
+<script src="js/data/pokedex.js"></script>
+<script src="js/data/items.js"></script>
+<script src="js/state.js"></script>
+<script src="js/sfx.js"></script>
+<script src="js/battle.js"></script>
+<script src="js/train.js"></script>
+<script src="js/eggs.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
